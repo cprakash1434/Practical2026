@@ -30,6 +30,7 @@ Step-3 Set Up a Virtual Environment
 Step-4 Install Project Dependencies
  pip install --upgrade pip
  pip install -r requirements.txt
+pip install streamlit
  pip install google-generativeai
 
 
