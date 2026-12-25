@@ -85,3 +85,8 @@ Check:
 kubectl get deployments
 kubectl get pods
 kubectl get svc
+--------------------------------------------------------------
+Delete the EKS cluster 
+
+eksctl delete cluster --name mlops-cluster --region ap-south-1
+
